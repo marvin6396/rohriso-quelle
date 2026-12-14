@@ -1,0 +1,21 @@
+{
+  "name": "Rohr-Iso",
+  "identifier": "de.grosshardt.rohriso.quelle",
+  "subtitle": "Rohr-Isometrien",
+  "apps": [
+    {
+      "name": "Rohr-Iso",
+      "bundleIdentifier": "de.grosshardt.rohriso",
+      "developerName": "Marvin Großhardt",
+      "subtitle": "Rohr-Isometrien zeichnen",
+      "localizedDescription": "Rohr-Isometrien auf dem iPad zeichnen (offline, Apple Pencil, PDF-Export).",
+      "iconURL": "https://raw.githubusercontent.com/marvin6396/rohriso-quelle/main/icon.png",
+      "tintColor": "1F4E79",
+      "version": "1.0.0",
+      "versionDate": "2026-12-14",
+      "size": 0,
+      "downloadURL": "https://github.com/marvin6396/rohriso-quelle/releases/latest/download/RohrIso.ipa"
+    }
+  ],
+  "news": []
+}
