@@ -11,11 +11,20 @@
       "localizedDescription": "Rohr-Isometrien auf dem iPad zeichnen (offline, Apple Pencil, PDF-Export).",
       "iconURL": "https://raw.githubusercontent.com/marvin6396/rohriso-quelle/main/icon.png",
       "tintColor": "1F4E79",
-      "version": "1.0.19",
+      "version": "1.0.20",
       "versionDate": "2026-12-18",
-      "size": 347340,
-      "downloadURL": "https://github.com/marvin6396/rohriso-quelle/releases/download/v1.0.19/RohrIso.ipa",
+      "size": 356450,
+      "downloadURL": "https://github.com/marvin6396/rohriso-quelle/releases/download/v1.0.20/RohrIso.ipa",
       "versions": [
+        {
+          "version": "1.0.20",
+          "buildVersion": "20",
+          "date": "2026-12-18",
+          "localizedDescription": "Rohr-Iso 1.0.20",
+          "downloadURL": "https://github.com/marvin6396/rohriso-quelle/releases/download/v1.0.20/RohrIso.ipa",
+          "size": 356450,
+          "minOSVersion": "17.5"
+        },
         {
           "version": "1.0.19",
           "buildVersion": "19",
@@ -95,15 +104,6 @@
           "localizedDescription": "Rohr-Iso 1.0.11",
           "downloadURL": "https://github.com/marvin6396/rohriso-quelle/releases/download/v1.0.11/RohrIso.ipa",
           "size": 332403,
-          "minOSVersion": "17.5"
-        },
-        {
-          "version": "1.0.10",
-          "buildVersion": "10",
-          "date": "2026-12-15",
-          "localizedDescription": "Rohr-Iso 1.0.10",
-          "downloadURL": "https://github.com/marvin6396/rohriso-quelle/releases/download/v1.0.10/RohrIso.ipa",
-          "size": 332059,
           "minOSVersion": "17.5"
         }
       ]
